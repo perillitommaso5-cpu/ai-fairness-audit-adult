@@ -1,5 +1,7 @@
 # AI Fairness Audit – Adult Income
 
+This is the first project of a series. The second one, a robustness test of the same model, is here: [ai-robustness-test-adult](https://github.com/perillitommaso5-cpu/ai-robustness-test-adult).
+
 **[English](#english) · [Italiano](#italiano)**
 
 ---
