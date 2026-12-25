@@ -117,3 +117,5 @@ Dati statunitensi del 1994; un solo modello e una sola divisione dei dati; il re
 ### Autore
 
 **Tommaso Perilli** – QA Engineer, in percorso verso la qualità dei sistemi AI e la conformità all'AI Act.
+
+**Next step:** [AI Act technical file](https://github.com/perillitommaso5-cpu/ai-technical-file-credit-model), which turns these results into compliance evidence.
