@@ -59,7 +59,7 @@ US data from 1994; a single model and a single train/test split; income used as 
 
 ### Author
 
-**Tommaso Perilli** – QA Engineer, working toward AI quality and AI Act compliance.
+**Tommaso Perilli** – Senior Software Quality Engineer, specialised in AI system testing and EU AI Act compliance.
 
 ---
 
@@ -116,6 +116,6 @@ Dati statunitensi del 1994; un solo modello e una sola divisione dei dati; il re
 
 ### Autore
 
-**Tommaso Perilli** – QA Engineer, in percorso verso la qualità dei sistemi AI e la conformità all'AI Act.
+**Tommaso Perilli** – Senior Software Quality Engineer, specializzato nel testing di sistemi AI e nella conformità all'AI Act.
 
 **Next step:** [AI Act technical file](https://github.com/perillitommaso5-cpu/ai-technical-file-credit-model), which turns these results into compliance evidence.
